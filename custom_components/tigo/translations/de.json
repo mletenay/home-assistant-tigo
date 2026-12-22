@@ -1,0 +1,32 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet",
+            "already_in_progress": "Die Einrichtung läuft bereits"
+        },
+        "error": {
+            "connection_error": "Verbindung fehlgeschlagen"
+        },
+        "flow_title": "Tigo CCA",
+        "step": {
+            "user": {
+                "data": {
+                    "host": "IP-Adresse",
+                    "username": "Benutzername",
+                    "password": "Passwort"
+                },
+                "description": "Mit Tigo CCA verbinden"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "turn_modules_off": {
+                "name": "Module ausschalten"
+            },
+            "turn_modules_on": {
+                "name": "Module einschalten"
+            }
+        }
+    }
+}
